@@ -87,10 +87,10 @@
   {
     "name": "Aniyomi: FrenchStream",
     "pkg": "eu.kanade.tachiyomi.animeextension.fr.frenchstream",
-    "apk": "aniyomi-fr.frenchstream-v14.8.apk",
+    "apk": "aniyomi-fr.frenchstream-v14.9.apk",
     "lang": "fr",
-    "code": 8,
-    "version": "14.8",
+    "code": 9,
+    "version": "14.9",
     "nsfw": 0,
     "sources": [
       {
